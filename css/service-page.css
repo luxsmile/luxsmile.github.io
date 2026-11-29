@@ -288,3 +288,15 @@ h1, h2, h3 { font-family: 'Playfair Display', serif; }
 /* Tooth gems page: short line under the header buttons */
 .svc-hero.side-right.gem-pos p.more { color: #fff; font-size: 15px; line-height: 1.6; margin: 28px auto 0; text-shadow: 0 1px 3px rgba(0,0,0,0.95), 0 0 12px rgba(0,0,0,0.85); }
 @media (min-width: 1024px) { .svc-hero.side-right.gem-pos p.more { margin-left: 0; } .svc-hero.side-right.gem-pos .inner { position: relative; top: 28px; } }
+
+/* Whitening page title picture: shown much smaller instead of filling the banner. Its edges are faded into #191614, so keep that colour */
+.svc-hero.side.whiten-hero { background-color: #191614; background-repeat: no-repeat; background-size: auto 70%; background-position: right center; padding-top: 70px; padding-bottom: 70px; }
+.svc-hero.side.whiten-hero::before { background: none; }
+/* Phones: a small picture at the top right, the words underneath */
+@media (max-width: 767px) {
+	.svc-hero.side.whiten-hero { background-size: min(66vw, 290px) auto; background-position: right top; padding-top: calc(min(66vw, 290px) * 0.85); padding-bottom: 44px; }
+}
+/* Tablets: smaller, so it stays clear of the words */
+@media (min-width: 768px) and (max-width: 1199px) {
+	.svc-hero.side.whiten-hero { background-size: 36% auto; }
+}
