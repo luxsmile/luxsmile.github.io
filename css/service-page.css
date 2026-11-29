@@ -300,3 +300,38 @@ h1, h2, h3 { font-family: 'Playfair Display', serif; }
 	.svc-hero.side-right.gem-pos.whiten::before { background: linear-gradient(180deg, rgba(10,10,10,0.62) 0, rgba(10,10,10,0.48) 250px, rgba(10,10,10,0) 310px); }
 	.svc-hero.side-right.gem-pos.whiten p.lead { min-height: 285px; }
 }
+
+/* Page title pictures in the tooth gems style: dark band, photo faded into #0a0a0a.
+   Computers: photo on the right of the words. Phones: photo behind the words, its subject clear between the words and the buttons.
+   Each page has hx-<name> with images/hx-<name>-wide.jpg and -phone.jpg */
+.svc-hero.hx { background-color: #0a0a0a; background-repeat: no-repeat; isolation: isolate; overflow: hidden; }
+.svc-hero.hx::before { display: none; }
+.svc-hero.hx .kicker, .svc-hero.hx h1, .svc-hero.hx p.lead { text-shadow: 0 1px 3px rgba(0,0,0,0.95), 0 0 12px rgba(0,0,0,0.85); }
+.svc-hero.hx p.more { color: #fff; font-size: 15px; line-height: 1.6; margin: 28px auto 0; }
+.svc-fees { max-width: 900px; margin: 0 auto; padding: 24px 24px 30px; }
+@media (min-width: 1024px) {
+	.svc-hero.hx { text-align: left; min-height: 580px; display: flex; flex-direction: column; justify-content: center; padding: 70px 24px; background-image: var(--wide); background-size: auto 100%; background-position: right center; }
+	.svc-hero.hx .inner { width: 100%; max-width: 1140px; }
+	.svc-hero.hx .inner > * { max-width: 500px; }
+	.svc-hero.hx .btn { margin-left: 0; margin-right: 12px; }
+	.svc-hero.hx p.more { margin-left: 0; }
+}
+@media (max-width: 1023px) {
+	.svc-hero.hx { --box: min(100vw, 520px); padding: 44px 16px 36px; }
+	.svc-hero.hx h1 { font-size: 30px; margin-bottom: 10px; }
+	.svc-hero.hx p.lead { position: relative; font-size: 15px; line-height: 1.55; margin-bottom: 250px; }
+	.svc-hero.hx p.lead::after { content: ""; position: absolute; z-index: -1; left: 50%; top: calc(100% - 170px); width: var(--box); height: calc(var(--box) * 1.128); transform: translateX(-50%); background: var(--phone) center / 100% 100% no-repeat; }
+}
+.hx-cleaning { --wide: url("../images/hx-cleaning-wide.jpg"); --phone: url("../images/hx-cleaning-phone.jpg"); }
+.hx-breath { --wide: url("../images/hx-breath-wide.jpg"); --phone: url("../images/hx-breath-phone.jpg"); }
+.hx-cdcp { --wide: url("../images/hx-cdcp-wide.jpg"); --phone: url("../images/hx-cdcp-phone.jpg"); }
+.hx-children { --wide: url("../images/hx-children-wide.jpg"); --phone: url("../images/hx-children-phone.jpg"); }
+.hx-deep { --wide: url("../images/hx-deep-wide.jpg"); --phone: url("../images/hx-deep-phone.jpg"); }
+.hx-fluoride { --wide: url("../images/hx-fluoride-wide.jpg"); --phone: url("../images/hx-fluoride-phone.jpg"); }
+.hx-mobile { --wide: url("../images/hx-mobile-wide.jpg"); --phone: url("../images/hx-mobile-phone.jpg"); }
+.hx-oral { --wide: url("../images/hx-oral-wide.jpg"); --phone: url("../images/hx-oral-phone.jpg"); }
+.hx-sensitivity { --wide: url("../images/hx-sensitivity-wide.jpg"); --phone: url("../images/hx-sensitivity-phone.jpg"); }
+.hx-articles { --wide: url("../images/hx-articles-wide.jpg"); --phone: url("../images/hx-articles-phone.jpg"); }
+.hx-visit { --wide: url("../images/hx-visit-wide.jpg"); --phone: url("../images/hx-visit-phone.jpg"); }
+.hx-gemcare { --wide: url("../images/hx-gemcare-wide.jpg"); --phone: url("../images/hx-gemcare-phone.jpg"); }
+.hx-sensiwhite { --wide: url("../images/hx-sensiwhite-wide.jpg"); --phone: url("../images/hx-sensiwhite-phone.jpg"); }
