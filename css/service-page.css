@@ -289,16 +289,17 @@ h1, h2, h3 { font-family: 'Playfair Display', serif; }
 .svc-hero.side-right.gem-pos p.more { color: #fff; font-size: 15px; line-height: 1.6; margin: 28px auto 0; text-shadow: 0 1px 3px rgba(0,0,0,0.95), 0 0 12px rgba(0,0,0,0.85); }
 @media (min-width: 1024px) { .svc-hero.side-right.gem-pos p.more { margin-left: 0; } .svc-hero.side-right.gem-pos .inner { position: relative; top: 28px; } }
 
-/* Whitening page title picture: in the background, a little smaller than filling the banner. Its edges are faded into #191614, so keep that colour */
-.svc-hero.side.whiten-hero { background-color: #191614; background-repeat: no-repeat; background-size: auto 100%; background-position: right center; }
-.svc-hero.side.whiten-hero::before { background: linear-gradient(90deg, rgba(25,22,20,0.45) 0%, rgba(25,22,20,0.25) 45%, rgba(25,22,20,0) 65%); }
-/* Phones: a smaller picture behind the title words, softly darkened so they stay readable */
+/* Whitening page title picture: covers the title area, at a smaller scale than a plain "cover" fill. Its edges are faded into #191614, so keep that colour */
+.svc-hero.side.whiten-hero { background-color: #191614; background-repeat: no-repeat; background-size: max(78%, 880px) auto; background-position: right 65%; }
+.svc-hero.side.whiten-hero::before { background: linear-gradient(90deg, rgba(25,22,20,0.55) 0%, rgba(25,22,20,0.42) 42%, rgba(25,22,20,0) 68%); }
+.svc-hero.side.whiten-hero .kicker, .svc-hero.side.whiten-hero h1, .svc-hero.side.whiten-hero p.lead { text-shadow: 0 1px 3px rgba(0,0,0,0.95), 0 0 12px rgba(0,0,0,0.8); }
+/* Phones: a large picture across the top with the smile clear, the words starting just under the smile */
 @media (max-width: 767px) {
-	.svc-hero.side.whiten-hero { background-size: min(100%, 460px) auto; background-position: right 24px; }
-	.svc-hero.side.whiten-hero::before { background: rgba(25,22,20,0.34); }
-	.svc-hero.side.whiten-hero .kicker, .svc-hero.side.whiten-hero h1, .svc-hero.side.whiten-hero p.lead { text-shadow: 0 1px 3px rgba(0,0,0,0.95), 0 0 12px rgba(0,0,0,0.8); }
+	.svc-hero.side.whiten-hero { --face: min(100vw, 520px); background-image: url('../images/whitening-radiant-smile-phone.jpg') !important; background-size: var(--face) auto; background-position: center top; padding-top: calc(var(--face) * 1.166 - 62px); }
+	.svc-hero.side.whiten-hero::before { background: none; }
 }
-/* Tablets: smaller, so it stays mostly clear of the words */
+/* Tablets: a little more shading, as the picture sits further behind the words */
 @media (min-width: 768px) and (max-width: 1199px) {
-	.svc-hero.side.whiten-hero { background-size: 60% auto; }
+	.svc-hero.side.whiten-hero { background-size: auto 100%; background-position: right center; }
+	.svc-hero.side.whiten-hero::before { background: linear-gradient(90deg, rgba(25,22,20,0.65) 0%, rgba(25,22,20,0.5) 55%, rgba(25,22,20,0.05) 85%); }
 }
