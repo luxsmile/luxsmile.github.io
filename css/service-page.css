@@ -338,3 +338,12 @@ h1, h2, h3 { font-family: 'Playfair Display', serif; }
 	.svc-hero.side-right.gem-pos:not(.whiten) { background-size: auto 132%; background-position: right 3% top 46% !important; }
 	.svc-hero.side-right.gem-pos:not(.whiten)::before { background: linear-gradient(180deg, #0a0a0a 0, rgba(10,10,10,0) 11%, rgba(10,10,10,0) 87%, #0a0a0a 100%); }
 }
+
+/* Bad breath page, computers only: photo on the right melting into black, words on the left like the other pages. Phones and tablets keep the full-photo look */
+@media (min-width: 1024px) {
+	.svc-hero.desk-right { background-color: #0a0a0a; background-image: url("../images/dry-mouth-hero-desk.jpg") !important; background-repeat: no-repeat; background-size: auto 100% !important; background-position: right center !important; text-align: left; min-height: 580px; display: flex; flex-direction: column; justify-content: center; padding: 70px 24px; }
+	.svc-hero.desk-right::before { display: none; }
+	.svc-hero.desk-right .inner { width: 100%; max-width: 1140px; }
+	.svc-hero.desk-right .inner > * { max-width: 500px; }
+	.svc-hero.desk-right .btn { margin-left: 0; margin-right: 12px; }
+}
