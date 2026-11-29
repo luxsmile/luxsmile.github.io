@@ -332,3 +332,9 @@ h1, h2, h3 { font-family: 'Playfair Display', serif; }
 .hx-visit { --wide: url("../images/hx-visit-wide.jpg"); --phone: url("../images/hx-visit-phone.jpg"); }
 .hx-gemcare { --wide: url("../images/hx-gemcare-wide.jpg"); --phone: url("../images/hx-gemcare-phone.jpg"); }
 .hx-sensiwhite { --wide: url("../images/hx-sensiwhite-wide.jpg"); --phone: url("../images/hx-sensiwhite-phone.jpg"); }
+
+/* Tooth gems on computers: face shown larger, in keeping with the whitening page; top and bottom melt into the dark */
+@media (min-width: 1024px) {
+	.svc-hero.side-right.gem-pos:not(.whiten) { background-size: auto 132%; background-position: right 3% top 46% !important; }
+	.svc-hero.side-right.gem-pos:not(.whiten)::before { background: linear-gradient(180deg, #0a0a0a 0, rgba(10,10,10,0) 11%, rgba(10,10,10,0) 87%, #0a0a0a 100%); }
+}
