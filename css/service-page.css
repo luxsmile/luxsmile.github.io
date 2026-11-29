@@ -289,17 +289,14 @@ h1, h2, h3 { font-family: 'Playfair Display', serif; }
 .svc-hero.side-right.gem-pos p.more { color: #fff; font-size: 15px; line-height: 1.6; margin: 28px auto 0; text-shadow: 0 1px 3px rgba(0,0,0,0.95), 0 0 12px rgba(0,0,0,0.85); }
 @media (min-width: 1024px) { .svc-hero.side-right.gem-pos p.more { margin-left: 0; } .svc-hero.side-right.gem-pos .inner { position: relative; top: 28px; } }
 
-/* Whitening page title picture: covers the title area, at a smaller scale than a plain "cover" fill. Its edges are faded into #191614, so keep that colour */
-.svc-hero.side.whiten-hero { background-color: #191614; background-repeat: no-repeat; background-size: max(78%, 880px) auto; background-position: right 65%; }
-.svc-hero.side.whiten-hero::before { background: linear-gradient(90deg, rgba(25,22,20,0.55) 0%, rgba(25,22,20,0.42) 42%, rgba(25,22,20,0) 68%); }
-.svc-hero.side.whiten-hero .kicker, .svc-hero.side.whiten-hero h1, .svc-hero.side.whiten-hero p.lead { text-shadow: 0 1px 3px rgba(0,0,0,0.95), 0 0 12px rgba(0,0,0,0.8); }
-/* Phones: a large picture across the top with the smile clear, the words starting just under the smile */
-@media (max-width: 767px) {
-	.svc-hero.side.whiten-hero { --face: min(100vw, 520px); background-image: url('../images/whitening-radiant-smile-phone.jpg') !important; background-size: var(--face) auto; background-position: center top; padding-top: calc(var(--face) * 1.166 - 62px); }
-	.svc-hero.side.whiten-hero::before { background: none; }
+/* Whitening page title picture: laid out like the tooth gems page (uses side-right gem-pos), photo faded into #0a0a0a.
+   The photo is cut through the face on its right side, so it stays flush with the right edge of the screen */
+@media (min-width: 1024px) {
+	.svc-hero.side-right.gem-pos.whiten { background-position: right center !important; }
 }
-/* Tablets: a little more shading, as the picture sits further behind the words */
-@media (min-width: 768px) and (max-width: 1199px) {
-	.svc-hero.side.whiten-hero { background-size: auto 100%; background-position: right center; }
-	.svc-hero.side.whiten-hero::before { background: linear-gradient(90deg, rgba(25,22,20,0.65) 0%, rgba(25,22,20,0.5) 55%, rgba(25,22,20,0.05) 85%); }
+@media (max-width: 1023px) {
+	/* Smaller face, like the gem photo, flush right. Her upper lip is 316px down: the words end above it and the buttons start below the mouth */
+	.svc-hero.side-right.gem-pos.whiten { --face: min(86vw, 400px); background-image: url('../images/whitening-header-phone.jpg') !important; background-position: right calc(316px - var(--face) * 0.964) !important; }
+	.svc-hero.side-right.gem-pos.whiten::before { background: linear-gradient(180deg, rgba(10,10,10,0.62) 0, rgba(10,10,10,0.48) 250px, rgba(10,10,10,0) 310px); }
+	.svc-hero.side-right.gem-pos.whiten p.lead { min-height: 285px; }
 }
