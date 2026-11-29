@@ -323,8 +323,7 @@ h1, h2, h3 { font-family: 'Playfair Display', serif; }
 	.svc-hero.hx p.lead::after { content: ""; position: absolute; z-index: -1; left: 50%; top: calc(100% - 170px); width: var(--box); height: calc(var(--box) * 1.128); transform: translateX(-50%); background: var(--phone) center / 100% 100% no-repeat; }
 }
 .hx-cleaning { --wide: url("../images/hx-cleaning-wide.jpg"); --phone: url("../images/hx-cleaning-phone.jpg"); }
-.hx-breath { --wide: url("../images/hx-breath-wide.jpg"); --phone: url("../images/hx-breath-phone.jpg"); }
-.hx-cdcp { --wide: url("../images/hx-cdcp-wide.jpg"); --phone: url("../images/hx-cdcp-phone.jpg"); }
+.hx-cdcp { --wide: url("../images/hx-cdcp-wide.jpg?v=2"); --phone: url("../images/hx-cdcp-phone.jpg?v=2"); }
 .hx-deep { --wide: url("../images/hx-deep-wide.jpg"); --phone: url("../images/hx-deep-phone.jpg"); }
 .hx-mobile { --wide: url("../images/hx-mobile-wide.jpg"); --phone: url("../images/hx-mobile-phone.jpg"); }
 .hx-oral { --wide: url("../images/hx-oral-wide.jpg"); --phone: url("../images/hx-oral-phone.jpg"); }
