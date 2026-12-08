@@ -95,8 +95,9 @@ for line in [
     "are a separate service.",
     "Whitening may not be recommended, or may need to wait, if I am pregnant or breastfeeding, or have "
     "untreated cavities, gum disease, significant sensitivity or gum recession.",
-    "For the best result, a professional cleaning is recommended at least 1 to 2 weeks before whitening. If "
-    "my last cleaning was longer ago, my hygienist may recommend a cleaning first.",
+    "For the best result, a professional cleaning is recommended before whitening, and for most clients it "
+    "can be done in the same visit. If I have gum disease, treatment and healing come first, and my "
+    "hygienist will advise how long to wait.",
     "If I plan to have fillings, bonding or a tooth gem, it is best to wait about two weeks after whitening.",
 ]:
     c.append(b(line))
