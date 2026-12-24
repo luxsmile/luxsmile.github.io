@@ -88,3 +88,7 @@ public/
 | Combined new-client visit (9 Dec 2026) | New booking type "New Client with Whitening" (3 hours, link leili-w2vzvg/new-client-whitening) so a new client can book assessment, cleaning and whitening on one day. Shown as a fifth card in the home page Book Now section and as a short link under the Book buttons on the teeth cleaning and teeth whitening pages. No price shown (whitening is cosmetic, not covered by insurance or CDCP). |
 | Real equipment photo (14 Dec 2026) | The first section of the Mobile Care page shows `images/mobile-care-equipment.jpg` (her own portable chair, stool and equipment case, her photo number 4 with the background blurred and lightened, at her request) in place of the bamboo toothbrush photo |
 | Short home page opening (16 Dec 2026) | Owner request: the top says only "Registered Dental Hygienist / In our studio or at your location", the insurance badge and the two buttons, so studio clients are not put off by a mobile-first message. The "How a home visit works" steps (added 12 Dec) were removed. The three photos under "Why Choose LuxSmile?" are again smile, bamboo toothbrush on wood, spa items; on phones they use a 2:3 shape so the toothbrush stays in view. Do not lengthen the opening or lead with mobile care without her asking |
+
+## Social media links (Dec 2026)
+
+The site links to LinkedIn only. Facebook and Instagram links were removed at the owner's request (she no longer wants to be active on social media). Do not add them back unless she asks.
